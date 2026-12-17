@@ -16,7 +16,7 @@ Choose your agent in the installer. See the setup guides for [Codex](https://tem
 
 > Use TempDeploy to preview my static build for two hours. Show me the file list and wait for my approval before uploading. Verify the page and its assets, then send me the URL and expiration time.
 
-For a restricted review, ask for a password before deploying. You can ask the agent to change it later. Keep the login private. Anyone with a public link can view the files.
+For a restricted review, follow the [password guide](https://tempdeploy.com/password-protected-preview.html) in your own terminal. You can change the password later. Keep the login out of chat. Anyone with a public link can view the files.
 
 ## What can I share?
 
@@ -26,6 +26,6 @@ For a restricted review, ask for a password before deploying. You can ask the ag
 
 The service runs no backend code. Keep secrets, personal data and private source files out of the upload. The [CLI](https://www.npmjs.com/package/@thea1lab/tempdeploy) saves the management credential locally. Keep that credential on the machine that created the preview.
 
-Read the [agent guide](https://tempdeploy.com/ai-agent-deployments.html) for JSON output, file checks and the optional paid plan.
+The skill only runs free previews. Read the [agent guide](https://tempdeploy.com/ai-agent-deployments.html) for JSON output and file checks.
 
 Made by [A1 Lab](https://thea1lab.com/). [MIT license](LICENSE).
