@@ -4,13 +4,15 @@ Ask your coding agent for a working preview link when you review a frontend chan
 
 ## Install in your project
 
-Read the [skill instructions](skills/tempdeploy/SKILL.md), then run this from your project directory with Node.js 22 or later.
+Read the [skill instructions](skills/tempdeploy/SKILL.md), then run this from your project directory.
 
 ```sh
 npx skills add thea1lab/tempdeploy-skill --skill tempdeploy
 ```
 
 Choose your agent in the installer. See the setup guides for [Codex](https://tempdeploy.com/codex.html) and [Claude Code](https://tempdeploy.com/claude-code.html).
+
+The skill can also use the [HTTP API](https://tempdeploy.com/openapi.json) when the CLI is unavailable. See the [Python example](https://tempdeploy.com/python-html-report.html) for a working request.
 
 ## Try it
 
