@@ -22,11 +22,11 @@ For a restricted review, follow the [password guide](https://tempdeploy.com/pass
 
 ## What can I share?
 
-- A self-contained HTML report or prototype
+- A [self-contained HTML report or prototype](https://tempdeploy.com/deploy-html.html)
 - A [Vite build](https://tempdeploy.com/deploy-vite.html) or other static folder with an index.html at its root
 - Up to 256 files and 8 MiB per preview
 
-The service runs no backend code. Keep secrets, personal data and private source files out of the upload. The [CLI](https://www.npmjs.com/package/@thea1lab/tempdeploy) saves the management credential locally. Keep that credential on the machine that created the preview.
+If the site runs on your laptop, see [how to share a localhost website](https://tempdeploy.com/share-localhost.html). The service runs no backend code. Keep secrets, personal data and private source files out of the upload. The [CLI](https://www.npmjs.com/package/@thea1lab/tempdeploy) saves the management credential locally. Keep that credential on the machine that created the preview.
 
 The skill only runs free previews. Read the [agent guide](https://tempdeploy.com/ai-agent-deployments.html) for JSON output and file checks.
 
